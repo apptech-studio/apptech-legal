@@ -13,6 +13,7 @@ edugrade/ios/{privacy,terms,support}.html
 motodoc/ios/{privacy,terms,support}.html
 santacall/ios/{privacy,terms,support}.html
 vanlinhtiendao/ios/{privacy,terms,support}.html
+broomcaster/ios/{privacy,support}.html
 ```
 
 ## Deploy
